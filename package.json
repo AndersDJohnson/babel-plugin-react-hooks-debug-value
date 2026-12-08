@@ -20,11 +20,11 @@
   "repository": "AndersDJohnson/babel-plugin-react-hooks-debug-value",
   "dependencies": {},
   "devDependencies": {
-    "@babel/cli": "^7.5.5",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^7.5.5",
     "@babel/preset-env": "^7.5.5",
     "@babel/preset-react": "^7.0.0",
-    "jest": "^24.8.0",
+    "jest": "^30.5.2",
     "prettier": "^1.18.2",
     "react": "16.8.6",
     "react-dom": "16.8.6"
